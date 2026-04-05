@@ -1,0 +1,12 @@
+git checkout master
+git pull origin master 
+git checkout -b (question name branch)
+#craete file 
+git add .
+git commit -m "message"
+git push origin (question name branch)
+
+#raise a pull request  on github 
+base branch : master 
+other branch : question name branch 
+verify changes then raise and merge request 
